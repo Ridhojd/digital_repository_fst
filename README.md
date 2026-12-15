@@ -91,6 +91,5 @@ Aplikasi web digital repository modern berbasis PHP Native (Clean MVC/OOP), MySQ
 
 ## 📄 Luaran Dokumen Modul Tutorial (Bobot 50%)
 Dokumentasi lengkap perancangan dan modul pembuatan aplikasi tersedia pada folder `docs/`:
-1. **Format DOCX**: [`docs/Modul_Tutorial_Digital_Repository_FST.docx`](docs/Modul_Tutorial_Digital_Repository_FST.docx)
-2. **Format PDF**: [`docs/Modul_Tutorial_Digital_Repository_FST.pdf`](docs/Modul_Tutorial_Digital_Repository_FST.pdf)
-3. **Format HTML**: [`docs/Modul_Tutorial_Digital_Repository_FST.html`](docs/Modul_Tutorial_Digital_Repository_FST.html)
+1. **Format DOCX**: [`docs/Modul Tutorial Repo FST.docx`](docs/Modul_Tutorial_Repo_FST.docx)
+2. **Format PDF**: [`docs/Modul Tutorial Repo FST.pdf`](docs/Modul_Tutorial_Repo_FST.pdf)
